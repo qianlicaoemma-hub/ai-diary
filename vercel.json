@@ -1,12 +1,6 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "vite build",
-  "outputDirectory": "dist/public",
-  "installCommand": "pnpm install --frozen-lockfile",
-  "framework": null,
-  "functions": {
-    "api/trpc/[procedure].ts": {
-      "maxDuration": 90
-    }
-  }
+  "framework": "nextjs",
+  "regions": [
+    "hnd1"
+  ]
 }
